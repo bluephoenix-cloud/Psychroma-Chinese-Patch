@@ -3,10 +3,19 @@
 
 ## 下载与适配
 
-**[下载 V1.00 正式版](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.00/Psychroma-zhCN-V1.00-Steam-Windows.zip)**　·　[发布页](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/tag/V1.00)　·　[SHA-256 校验文件](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.00/Psychroma-zhCN-V1.00-Steam-Windows.zip.sha256)
-
+**[下载 V1.01 正式版](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.01/Psychroma-zhCN-V1.01-Steam-Windows.zip)**　·　[发布页](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/tag/V1.01)　·　[SHA-256 校验文件](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.01/Psychroma-zhCN-V1.01-Steam-Windows.zip.sha256)
 
 适用于 [Steam 版 Psychroma](https://store.steampowered.com/app/1879950/)（Windows，Build 16808324）。请先安装正版游戏。
+
+## V1.01 更新说明
+
+本次调整了 26 处对白和选项，让回答更贴合角色当时的语气。
+
+- 区分确认、答应请求和表示理解。例如，回答“现在，可以继续了吗？”时，从“是的，博士。”改为“可以，博士。”
+- 根据前一句分别翻译相同的英文短答。例如，听到“你觉不觉得这儿很热？”时，角色会回答“……不热。”
+- 将术前“准备好了吗？”的选项改成“准备好了”和“还没准备好”。存读档和道具操作仍使用“是／否”。
+
+**已安装 V1.00 的玩家可以直接升级。** 请保留原版备份，退出游戏后运行新版安装程序，无需先卸载。
 
 ## 安装方法
 
@@ -24,7 +33,10 @@
 若游戏版本不匹配、文件被其他模组修改或备份损坏，安装程序会停止操作。请先检查游戏版本和文件状态，勿强行覆盖。
 
 ## 汉化范围与验证
-游戏使用GPT 6.3 Astra进行翻译和润色，汉化了剧情对白、菜单、物品说明、终端日志和问答界面。本人已对文本进行了人工校对和实际测试，安装后可以正常解锁Steam成就。
+
+本项目使用 GPT 6.3 Astra 进行翻译和润色，并经过人工校对。汉化范围包括剧情对白、菜单、物品说明、终端日志和问答界面。
+
+玩家已在本次修订前实机通关并正常解锁 Steam 成就。V1.01 已检查字形、对白换行与控制标记，并在独立副本上验证安装、升级和恢复。新版未重新通关，选项在不同分辨率下的显示效果尚未实机验证。
 
 ## 游戏截图
 
