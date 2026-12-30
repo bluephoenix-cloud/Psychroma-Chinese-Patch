@@ -3,19 +3,17 @@
 
 ## 下载与适配
 
-**[下载 V1.01 正式版](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.01/Psychroma-zhCN-V1.01-Steam-Windows.zip)**　·　[发布页](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/tag/V1.01)　·　[SHA-256 校验文件](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.01/Psychroma-zhCN-V1.01-Steam-Windows.zip.sha256)
+**[下载 V1.02 正式版](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.02/Psychroma-zhCN-V1.02-Steam-Windows.zip)**　·　[发布页](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/tag/V1.02)　·　[SHA-256 校验文件](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.02/Psychroma-zhCN-V1.02-Steam-Windows.zip.sha256)
 
 适用于 [Steam 版 Psychroma](https://store.steampowered.com/app/1879950/)（Windows，Build 16808324）。请先安装正版游戏。
 
-## V1.01 更新说明
+## V1.02 更新说明
 
-本次调整了 26 处对白和选项，让回答更贴合角色当时的语气。
+- 设备按钮和操作提示中的“开始游戏”改为“启动”，主菜单仍显示“新游戏”。
+- 将“祭坛”和“祭坛室”统一改为“记忆祭坛”和“记忆祭坛室”，同步更新房间入口、剧情对白和“使用记忆祭坛？”等交互提示。
+- 保留 V1.01 的问答润色。本次只调整显示文字和对白换行，谜题操作与剧情分支不变。
 
-- 区分确认、答应请求和表示理解。例如，回答“现在，可以继续了吗？”时，从“是的，博士。”改为“可以，博士。”
-- 根据前一句分别翻译相同的英文短答。例如，听到“你觉不觉得这儿很热？”时，角色会回答“……不热。”
-- 将术前“准备好了吗？”的选项改成“准备好了”和“还没准备好”。存读档和道具操作仍使用“是／否”。
-
-**已安装 V1.00 的玩家可以直接升级。** 请保留原版备份，退出游戏后运行新版安装程序，无需先卸载。
+**V1.00 和 V1.01 均可直接升级。** 请保留原版备份，退出游戏后运行新版安装程序，点击“安装汉化”，无需先卸载。
 
 ## 安装方法
 
