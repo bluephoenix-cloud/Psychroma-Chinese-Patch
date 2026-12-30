@@ -1,12 +1,12 @@
 # 《心象残色》Psychroma 简体中文补丁
+《心象残色 Psychroma》的非官方简体中文补丁。
+
+## 下载与适配
 
 **[下载 V1.00 正式版](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.00/Psychroma-zhCN-V1.00-Steam-Windows.zip)**　·　[发布页](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/tag/V1.00)　·　[SHA-256 校验文件](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/releases/download/V1.00/Psychroma-zhCN-V1.00-Steam-Windows.zip.sha256)
 
-![《心象残色》中文主菜单](images/01.jpg)
 
 适用于 [Steam 版 Psychroma](https://store.steampowered.com/app/1879950/)（Windows，Build 16808324）。请先安装正版游戏。
-
-补丁汉化了剧情对白、菜单、物品说明、终端日志和问答界面。玩家已实机通关并正常解锁 Steam 成就。通关后又完成了一轮文字校对和安装程序验证。
 
 ## 安装方法
 
@@ -23,7 +23,14 @@
 
 若游戏版本不匹配、文件被其他模组修改或备份损坏，安装程序会停止操作。请先检查游戏版本和文件状态，勿强行覆盖。
 
+## 汉化范围与验证
+游戏使用GPT 6.3 Astra进行翻译和润色，汉化了剧情对白、菜单、物品说明、终端日志和问答界面。本人已对文本进行了人工校对和实际测试，安装后可以正常解锁Steam成就。
+
 ## 游戏截图
+
+### 主菜单
+
+![主菜单](images/01.jpg)
 
 ### 剧情对白
 
@@ -37,6 +44,6 @@
 
 ![中文问句与按键](images/04.jpg)
 
-## 关于本项目
+## 版权与免责声明
 
 本补丁为非官方汉化。《心象残色》为本项目采用的中文译名。游戏及截图版权归原权利人所有。字体署名和许可见补丁内的 licenses 文件夹。
