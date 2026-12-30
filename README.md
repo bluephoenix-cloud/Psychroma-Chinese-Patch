@@ -46,4 +46,12 @@
 
 ## 版权与免责声明
 
-本补丁为非官方汉化。《心象残色》为本项目采用的中文译名。游戏及截图版权归原权利人所有。字体署名和许可见补丁内的 licenses 文件夹。
+1. 本补丁仅供学习与交流使用，不得用于商业用途。请在购买 [《Psychroma》正版游戏](https://store.steampowered.com/app/1879950/) 后使用。
+
+2. 游戏原文、画面、音乐及其他游戏资源的版权归各自权利人所有。《心象残色》为本项目采用的非官方中文译名。中文译文署名 **bluephoenix-cloud**，译者有权授权的部分采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)（署名—非商业性使用—相同方式共享）许可。该许可不涵盖原游戏资源、字体或安装程序。
+
+   [Fusion Pixel Font](https://github.com/TakWolf/fusion-pixel-font) 和 Liberation Sans 采用 [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/)，Pixel Operator Mono 8 采用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。[Silver Medium](https://poppyworks.itch.io/silver) 的许可与署名要求见作者页面。字体来源、修改及混合字库的再分发说明见补丁内的 **licenses** 文件夹。如有侵权，请通过 [GitHub Issues](https://github.com/bluephoenix-cloud/Psychroma-Chinese-Patch/issues) 联系我们核实处理。
+
+3. 本补丁为非官方汉化，与游戏开发商及发行商无关。请在安装前备份重要文件和存档。在适用法律允许的范围内，作者不对使用本补丁造成的损失承担责任。
+
+4. 请在使用前仔细阅读并确认理解以上条款。如不同意，请勿使用本补丁。
